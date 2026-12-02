@@ -144,18 +144,18 @@ export const pageSEOConfigs = {
     url: "/apps",
   },
   ai: {
-    title: "AI Tools — Nextup Resources",
-    description: "Discover the best AI tools for writing, coding, design, video and productivity — organized and searchable.",
+    title: "Best AI Tools Directory: Writing, Coding, Design & Video",
+    description: "Discover the best AI tools for writing, coding, design, video and productivity, organized by category and searchable in one free directory.",
     url: "/ai",
   },
   fossApps: {
-    title: "FOSS Apps — Nextup Resources",
-    description: "Hand-picked free and open-source Android apps with live GitHub release info.",
+    title: "Best FOSS Android Apps: Free & Open-Source Picks",
+    description: "Hand-picked free and open-source Android apps with live GitHub release info, versions and download links straight from the developers.",
     url: "/foss-apps",
   },
   shizukuApps: {
-    title: "Shizuku Apps — Nextup Resources",
-    description: "Powerful Android apps that use Shizuku for advanced permissions without root.",
+    title: "Best Shizuku Apps for Android (No Root Needed)",
+    description: "Powerful Android apps that use Shizuku for advanced system permissions without root: app freezers, tweakers, installers and more.",
     url: "/shizuku-apps",
   },
   morphe: {
@@ -164,8 +164,8 @@ export const pageSEOConfigs = {
     url: "/morphe",
   },
   materialYou: {
-    title: "Material You Apps — Nextup Resources",
-    description: "1000+ Android apps that adopt Material You design, searchable and organized by category.",
+    title: "1000+ Material You Android Apps, by Category",
+    description: "Browse 1000+ Android apps that use Material You and dynamic colour, searchable and organized by category.",
     url: "/material-you",
   },
   telegramTweaks: {
@@ -174,8 +174,8 @@ export const pageSEOConfigs = {
     url: "/telegram-tweaks",
   },
   developerRoadmap: {
-    title: "Developer Roadmap — Nextup Resources",
-    description: "Community-curated developer roadmaps covering web, mobile, AI and DevOps career paths.",
+    title: "Developer Roadmaps: Web, Mobile, AI & DevOps",
+    description: "Community-curated developer roadmaps for web, mobile, AI and DevOps career paths, with the skills to learn at each step.",
     url: "/developer-roadmap",
   },
   specialCourses: {
@@ -214,33 +214,33 @@ export const pageSEOConfigs = {
     url: "/tv-apps",
   },
   os: {
-    title: "Custom OS Builds — Nextup Resources",
-    description: "Custom Android OS builds and ROMs, organized and kept up to date.",
+    title: "Custom Android ROMs & OS Builds List",
+    description: "Custom Android OS builds and ROMs such as privacy-focused and AOSP-based systems, organized with links to official sources.",
     url: "/os",
   },
   apiHub: {
-    title: "API Hub — Free Public APIs",
-    description: "Browse hundreds of free public APIs by category, sourced live and kept up to date.",
+    title: "Free Public APIs Directory, by Category",
+    description: "Browse hundreds of free public APIs by category, with auth, HTTPS and CORS details, sourced live from the public-apis list.",
     url: "/api-hub",
   },
   games: {
-    title: "Open Source Games — Nextup Resources",
-    description: "Hand-picked open-source games you can play, study or contribute to.",
+    title: "Best Open-Source Games to Play & Contribute To",
+    description: "Hand-picked open-source games you can play, study or contribute to, with links to their source code and official sites.",
     url: "/games",
   },
   iot: {
-    title: "Awesome IoT — Nextup Resources",
-    description: "Curated open-source IoT projects, tools and hardware resources.",
+    title: "Awesome IoT: Open-Source IoT Projects & Tools",
+    description: "Curated open-source IoT projects, platforms, tools and hardware resources for makers and developers.",
     url: "/iot",
   },
   androidRe: {
-    title: "Android Reverse Engineering — Nextup Resources",
-    description: "Tools, guides and resources for Android reverse engineering and security research.",
+    title: "Android Reverse Engineering Tools & Guides",
+    description: "Tools, guides and resources for Android reverse engineering and security research: decompilers, debuggers, hooking and analysis.",
     url: "/android-re",
   },
   designMd: {
-    title: "Design Markdown — Nextup Resources",
-    description: "Curated design resources, systems and references collected in one place.",
+    title: "Design Systems & Design Resources (DESIGN.md)",
+    description: "Curated design systems, guidelines and references from real products, collected in one place for designers and developers.",
     url: "/design-md",
   },
   admin: {

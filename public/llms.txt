@@ -1,0 +1,18 @@
+# NextUp Resource
+
+> A curated directory of open-source apps, developer resources and tools: FOSS Android apps, Shizuku apps, Material You apps, developer roadmaps, operating systems, public API hub, games, IoT and Android reverse-engineering resources, and DESIGN.md references.
+
+Site: https://nextup-resource.vercel.app
+
+## Sections
+- [AI tools](https://nextup-resource.vercel.app/ai)
+- [FOSS apps](https://nextup-resource.vercel.app/foss-apps)
+- [Shizuku apps](https://nextup-resource.vercel.app/shizuku-apps)
+- [Material You apps](https://nextup-resource.vercel.app/material-you)
+- [Developer roadmap](https://nextup-resource.vercel.app/developer-roadmap)
+- [Operating systems](https://nextup-resource.vercel.app/os)
+- [API hub](https://nextup-resource.vercel.app/api-hub)
+- [Games](https://nextup-resource.vercel.app/games)
+- [IoT](https://nextup-resource.vercel.app/iot)
+- [Android reverse engineering](https://nextup-resource.vercel.app/android-re)
+- [DESIGN.md](https://nextup-resource.vercel.app/design-md)
